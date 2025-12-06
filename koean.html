@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlowSkin — Korean-style Skincare Shop</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;600;800&display=swap" rel="stylesheet">
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="korean.css">
+</head>
+<body>
+  <main class="shop" role="main" aria-label="GlowSkin Korean skincare shop">
+    <!-- Top navigation with logo + home -->
+    <nav class="topnav" aria-label="Main navigation">
+      <div class="logo" aria-hidden="false">
+        <!-- Inline SVG logo so it always shows -->
+        <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GlowSkin logo">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#8b3fa8"/>
+              <stop offset="1" stop-color="#3b1c6e"/>
+            </linearGradient>
+          </defs>
+          <rect width="160" height="40" rx="10" fill="url(#g)"/>
+          <text x="18" y="26" font-family="Nunito, Arial, sans-serif" font-weight="800" font-size="16" fill="#fff">GlowSkin</text>
+        </svg>
+      </div>
+
+      <ul class="navlinks">
+        <li><a href="#" class="active" aria-current="page">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+
+    <header>
+      <h1>Korean-Inspired Skincare</h1>
+      <p class="subtitle">Clean, gentle, and brightening daily care</p>
+    </header>
+
+    <section class="products" aria-label="Products list">
+      <!-- Card 1 -->
+      <article class="card" tabindex="0">
+        <div class="thumb" aria-hidden="true">
+          <!-- inline SVG placeholder image (always visible) -->
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cleanser">
+            <rect x="10" y="8" width="44" height="48" rx="8" fill="#fff"/>
+            <path d="M22 22c6-8 20-8 24 0" stroke="#c37aa7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="34" r="6" fill="#f7e6f1"/>
+          </svg>
+        </div>
+
+        
+        <img src="data:image/jpeg;base64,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" alt="">
+        <div class="tag">Cleanser</div>
+        <h3 class="title">Foam Facial Cleanser</h3>
+        <div class="desc">Gentle foam for deep cleansing</div>
+        <div class="actions">
+          <a class="btn" href="#" role="button" aria-label="Add Foam Facial Cleanser to cart">
+            Add to Cart <span class="price">— $15.00</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" tabindex="0">
+        <div class="thumb" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="moisturizer">
+            <rect x="12" y="10" width="40" height="44" rx="10" fill="#fff"/>
+            <path d="M22 36c4-6 16-6 20 0" stroke="#7aa6b5" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="32" cy="26" r="4" fill="#e9f7f7"/>
+          </svg>
+        </div>
+      <img src="data:image/jpeg;base64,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" alt="">
+        <div class="tag">Moisturizer</div>
+        <h3 class="title">Hydrating Moisturizer</h3>
+        <div class="desc">Lightweight hydration for daily use</div>
+        <div class="actions">
+          <a class="btn" href="#" role="button" aria-label="Add Hydrating Moisturizer to cart">
+            Add to Cart <span class="price">— $22.90</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" tabindex="0">
+        <div class="thumb" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="serum">
+            <rect x="18" y="6" width="28" height="50" rx="6" fill="#fff"/>
+            <path d="M32 18v8" stroke="#f0c6a8" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="32" cy="38" r="6" fill="#fff2ee"/>
+          </svg>
+        </div>
+
+        <div class="tag">Serum</div>
+        <h3 class="title">Vitamin C Brightening Serum</h3>
+        <div class="desc">Natural brightening and antioxidant support</div>
+        <div class="actions">
+          <a class="btn" href="#" role="button" aria-label="Add Vitamin C Serum to cart">
+            Add to Cart <span class="price">— $18.50</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card" tabindex="0">
+        <div class="thumb" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sunscreen">
+            <rect x="10" y="8" width="44" height="48" rx="8" fill="#fff"/>
+            <path d="M22 22h20" stroke="#ffd26a" stroke-width="3" stroke-linecap="round"/>
+            <path d="M20 36h24" stroke="#ffd26a" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="tag">Sunscreen</div>
+        <h3 class="title">SPF 50+ Sunscreen</h3>
+        <div class="desc">Everyday UV protection</div>
+        <div class="actions">
+          <a class="btn" href="#" role="button" aria-label="Add SPF 50+ Sunscreen to cart">
+            Add to Cart <span class="price">— $20.00</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="card" tabindex="0">
+        <div class="thumb" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="toner">
+            <rect x="16" y="8" width="32" height="48" rx="8" fill="#fff"/>
+            <path d="M24 28h16" stroke="#e7b8d9" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="32" cy="38" r="5" fill="#fff4f8"/>
+          </svg>
+        </div>
+
+        <div class="tag">Toner</div>
+        <h3 class="title">Rose Water Toner</h3>
+        <div class="desc">Soothing hydration to refresh skin</div>
+        <div class="actions">
+          <a class="btn" href="#" role="button" aria-label="Add Rose Water Toner to cart">
+            Add to Cart <span class="price">— $12.99</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="card" tabindex="0">
+        <div class="thumb" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mask">
+            <rect x="12" y="10" width="40" height="44" rx="10" fill="#fff"/>
+            <path d="M20 30c6-8 20-8 24 0" stroke="#9aa3c1" stroke-width="2.6" stroke-linecap="round"/>
+            <rect x="26" y="36" width="12" height="6" rx="2" fill="#f2f6ff"/>
+          </svg>
+        </div>
+
+        <div class="tag">Mask</div>
+        <h3 class="title">Charcoal Clay Mask</h3>
+        <div class="desc">Deep-cleanse for clearer pores</div>
+        <div class="actions">
+          <a class="btn" href="#" role="button" aria-label="Add Charcoal Clay Mask to cart">
+            Add to Cart <span class="price">— $14.50</span>
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <footer class="shop-foot" aria-hidden="false">
+      Free shipping on orders over $45 • Natural ingredients • Korean-inspired formulas
+    </footer>
+  </main>
+</body>
+</html>
